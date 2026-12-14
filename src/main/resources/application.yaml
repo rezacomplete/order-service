@@ -23,7 +23,7 @@ spring:
     password: ${spring.r2dbc.password}
     url: jdbc:postgresql://localhost:5432/polardb_order
   config:
-    import: "optional:configserver:"
+    import: ""
   cloud:
     config:
       uri: http://localhost:8888
